@@ -2,17 +2,11 @@
 
 product and AI engineer in manila. i build things people actually use.
 
-<img src="assets/ode.png" width="18" height="18" alt=""> **now** · AI engineering intern at **[Ode with Anthropic](https://www.ode.com/)**<br><img src="assets/nextpay.png" width="18" height="18" alt=""> **previously** · software engineering intern at **[NextPay (YC W21)](https://alexi.life/work/nextpay)**
+now at [<img src="assets/ode.png" width="16" alt="">&nbsp;**Ode with Anthropic**](https://www.ode.com/ "AI engineering intern")  ·  previously at [<img src="assets/nextpay.png" width="16" alt="">&nbsp;**NextPay**](https://alexi.life/work/nextpay "Software engineering intern") (YC W21), <img src="assets/swarm.png" width="16" alt="">&nbsp;Swarm, <img src="assets/bytespace.png" width="16" alt="">&nbsp;Bytespace and <img src="assets/sipscale.png" width="16" alt="">&nbsp;Sip & Scale.
 
-i’ve also worked with <img src="assets/swarm.png" width="16" alt=""> **Swarm**, <img src="assets/bytespace.png" width="16" alt=""> **Bytespace**, and <img src="assets/sipscale.png" width="16" alt=""> **Sip & Scale**.
+i made [Snowsy](https://snowsy.app/) for letters you can only open on Christmas and [Bluefolio](https://bluefolio.app) for sharing your work. i also built [walkthrough](https://github.com/itsalexi/walkthrough) to record app demos and [Pilot](https://github.com/itsalexi/pilot-ux) to see where a first-time user might get stuck.
 
-### lately
-
-- [Snowsy](https://snowsy.app/) · send someone a letter they can only open on Christmas.
-- [walkthrough](https://github.com/itsalexi/walkthrough) · record a Mac app while Claude drives it in the background.
-- [Pilot](https://github.com/itsalexi/pilot-ux) · watch simulated first-time users try your app and see where they get stuck.
-
-i also built [Bluefolio](https://bluefolio.app). my teams won the eGovPH hackathon with eSalba and placed 3rd at OpenAI Build Week Manila with [Yardshtick](https://github.com/itsalexi/yardshtick). i’m part of StellarPH’s PH100 2026.
+my teams won the eGovPH Hackathon with eSalba and placed 3rd at OpenAI Build Week Manila with [Yardshtick](https://github.com/itsalexi/yardshtick). i’m part of StellarPH’s PH100 2026.
 
 <details>
 <summary>tools i use</summary>
